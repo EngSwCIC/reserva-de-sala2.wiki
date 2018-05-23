@@ -12,3 +12,7 @@ Implementa a view para a reserva de salas e cria a controller.
 ## 1.6 Classe Sala
 Implementa a classe sala com os seus atributos e monta uma seed para o Banco de Dados.
 
+# 2. Papéis
+Scrum master: Gabriel Lobão
+
+
