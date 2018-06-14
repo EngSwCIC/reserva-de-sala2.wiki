@@ -5,6 +5,6 @@ Na branch "teste_nova_reserva" serão executados os testes da issue8, avaliando 
 |Branch|Responsável|
 |:-:|:-:|
 |teste_nova_reserva|André Fernandes|
-|   |   |
+|teste_login|Gabriel Lobão|
 |   |   |
 |   |   |
