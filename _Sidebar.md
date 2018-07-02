@@ -1,3 +1,8 @@
 * [Home](https://github.com/EngSwCIC/reserva-de-sala2/wiki)
-  * [Arquitetura do Sistema](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Arquitetura-do-Sistema)
+ * [Arquitetura do Sistema](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Arquitetura-do-Sistema)
+ * [Política de Branch](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Pol%C3%ADtica-de-Branch)
+ * [Regras de Negócio](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Regras-de-Neg%C3%B3cio)
+ * [Visão Geral](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Vis%C3%A3o-Geral)
+* Sprint 1
+ * a
 * [Branches de Avaliação](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Branches-de-Avalia%C3%A7%C3%A3o)
