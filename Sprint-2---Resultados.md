@@ -1,8 +1,8 @@
-Pontos Positivos:
+**Pontos Positivos**:
 
 * Melhoria no planejamento das histórias de usuário.
 
-Pontos Negativos:
+**Pontos Negativos**:
 
 * Atraso no planejamento;
 
