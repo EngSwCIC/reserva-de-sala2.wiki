@@ -1,3 +1,13 @@
+# 1. Dados
+
+Data de início: 23 de maio de 2018
+
+Data de Término: 13 de junho de 2018
+
+Duração: 21 dias
+
+Pontos planejados: 8 pontos
+
 # 1. Issues
 
 ## 1.1 Nova Reserva
@@ -11,3 +21,4 @@ Criar página que apresenta as reservas de uma determinada sala, bem como os dad
 
 # 2. Papéis
 Scrum master: André Fernandes
+
