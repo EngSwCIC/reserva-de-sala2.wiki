@@ -1,10 +1,10 @@
-Pontos Positivos:
+**Pontos Positivos**:
 
 * Entendimento da plataforma;
 
 * Primeiros resultados do projeto.
 
-Pontos Negativos:
+**Pontos Negativos**:
 
 * Atraso no planejamento;
 
