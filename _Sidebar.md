@@ -4,8 +4,6 @@
 
   * [Arquitetura do Sistema](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Arquitetura-do-Sistema)
 
-  * [Política de Branch](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Pol%C3%ADtica-de-Branch)
-
   * [Regras de Negócio](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Regras-de-Neg%C3%B3cio)
 
 * Sprints
