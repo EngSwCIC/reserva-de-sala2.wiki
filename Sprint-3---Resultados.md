@@ -1,8 +1,8 @@
-Pontos Positivos:
+**Pontos Positivos**:
 
 * Execução de testes;
 
-Pontos Negativos:
+**Pontos Negativos**:
 
 * Atraso no planejamento;
 
