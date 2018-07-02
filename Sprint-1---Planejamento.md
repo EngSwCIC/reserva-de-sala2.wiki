@@ -1,12 +1,12 @@
 # 1. Dados
 
-Data de início: 10 de abril de 2018
+Data de início: 25 de abril de 2018
 
-Data de Término: 23 de maio de 2018
+Data de Término: 9 de maio de 2018
 
 Duração: 14 dias
 
-Pontos planejados: 8 pontos
+Pontos planejados: 2 pontos
 
 # 2. Issues
 ## 1.1 Cadastro de usuário 
