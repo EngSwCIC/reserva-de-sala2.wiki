@@ -26,4 +26,8 @@
 
     * [Resultado](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Sprint-3---Resultados)
 
+* [Cobertura de Testes](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Cobertura-de-Testes)
+
 * [Branches de Avaliação](https://github.com/EngSwCIC/reserva-de-sala2/wiki/Branches-de-Avalia%C3%A7%C3%A3o)
+
+
